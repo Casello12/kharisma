@@ -12,7 +12,7 @@
                                 <li><a class="nav-link" href="layout-top-navigation.html">Top Navigation</a></li>
                             </ul> -->
 </li>
-<li class=""><a class="nav-link" href="#"><i class="far fa-square"></i>
+<li class=""><a class="nav-link" href="#"><i class="far fa fa-users"></i>
         <span>Pelanggan</span></a></li>
 <li class=""><a class="nav-link" href="#"><i class="fas fa-th"></i>
         <span>Supplier</span></a>

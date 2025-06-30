@@ -19,10 +19,10 @@
                     </div>
                     <div class="card-wrap">
                         <div class="card-header">
-                            <h4>Total Admin</h4>
+                            <h4>Total User</h4>
                         </div>
                         <div class="card-body">
-                            10
+                            4
                         </div>
                     </div>
                 </div>
@@ -34,7 +34,7 @@
                     </div>
                     <div class="card-wrap">
                         <div class="card-header">
-                            <h4>News</h4>
+                            <h4>Total Barang di Stok</h4>
                         </div>
                         <div class="card-body">
                             42
@@ -49,7 +49,7 @@
                     </div>
                     <div class="card-wrap">
                         <div class="card-header">
-                            <h4>Reports</h4>
+                            <h4>Jumlah Pengiriman Bulan Ini</h4>
                         </div>
                         <div class="card-body">
                             1,201
@@ -64,10 +64,10 @@
                     </div>
                     <div class="card-wrap">
                         <div class="card-header">
-                            <h4>Online Users</h4>
+                            <h4>Total Pendapatan Bulan Ini</h4>
                         </div>
                         <div class="card-body">
-                            47
+                            Rp. 30.000.000
                         </div>
                     </div>
                 </div>
@@ -77,7 +77,7 @@
             <div class="col-lg-8 col-md-12 col-12 col-sm-12">
                 <div class="card">
                     <div class="card-header">
-                        <h4>Statistics</h4>
+                        <h4>Statistik Penjualan</h4>
                         <div class="card-header-action">
                             <div class="btn-group">
                                 <a href="#" class="btn btn-primary">Week</a>
@@ -92,25 +92,25 @@
                                 <span class="text-muted"><span class="text-primary"><i
                                             class="fas fa-caret-up"></i></span> 7%</span>
                                 <div class="detail-value">$243</div>
-                                <div class="detail-name">Today's Sales</div>
+                                <div class="detail-name">Penjualan Hari Ini</div>
                             </div>
                             <div class="statistic-details-item">
                                 <span class="text-muted"><span class="text-danger"><i
                                             class="fas fa-caret-down"></i></span> 23%</span>
                                 <div class="detail-value">$2,902</div>
-                                <div class="detail-name">This Week's Sales</div>
+                                <div class="detail-name">Penjualan Minggu Ini</div>
                             </div>
                             <div class="statistic-details-item">
                                 <span class="text-muted"><span class="text-primary"><i
                                             class="fas fa-caret-up"></i></span>9%</span>
                                 <div class="detail-value">$12,821</div>
-                                <div class="detail-name">This Month's Sales</div>
+                                <div class="detail-name">Penjualan Bulan Ini</div>
                             </div>
                             <div class="statistic-details-item">
                                 <span class="text-muted"><span class="text-primary"><i
                                             class="fas fa-caret-up"></i></span> 19%</span>
                                 <div class="detail-value">$92,142</div>
-                                <div class="detail-name">This Year's Sales</div>
+                                <div class="detail-name">Penjualan Tahun Ini</div>
                             </div>
                         </div>
                     </div>
@@ -118,4 +118,25 @@
             </div>
         </div>
 </section>
+<?= $this->endSection() ?>
+
+<?= $this->section('scripts') ?>
+<script>
+var ctx = document.getElementById('myChart').getContext('2d');
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: ['Jan', 'Feb', 'Mar', 'Apr'],
+        datasets: [{
+            label: 'Penjualan',
+            data: [12000, 19000, 3000, 5000],
+            backgroundColor: '#6777ef'
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false
+    }
+});
+</script>
 <?= $this->endSection() ?>

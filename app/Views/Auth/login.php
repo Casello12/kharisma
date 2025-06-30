@@ -16,6 +16,7 @@
     <!-- Template CSS -->
     <link rel="stylesheet" href="<?= base_url() ?>/template/assets/css/style.css">
     <link rel="stylesheet" href="<?= base_url() ?>/template/assets/css/components.css">
+    <link rel="icon" href="<?= base_url('kharisma-logo.png') ?>" type="image/png">
 </head>
 
 <body>
@@ -74,7 +75,7 @@
                         </form>
 
                         <div class="text-center mt-5 text-small">
-                            Copyright &copy; PT Kharisma Sukses Persada. Made with 💙 by Stisla
+                            Copyright &copy; PT Kharisma Sukses Persada.
                             <div class="mt-2">
                                 <a href="#">Privacy Policy</a>
                                 <div class="bullet"></div>

@@ -13,7 +13,7 @@
         integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous"> -->
     <link rel="stylesheet" href="<?= base_url() ?>/template/node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="<?= base_url() ?>/template/node_modules/@fortawesome/fontawesome-free/css/all.min.css">
-
+    <link rel="icon" href="<?= base_url('kharisma-logo.png') ?>" type="image/png">
 
     <!-- CSS Libraries -->
     <link rel="stylesheet" href="/template/node_modules/jqvmap/dist/jqvmap.min.css">
@@ -271,7 +271,7 @@
             <div class="main-sidebar">
                 <aside id="sidebar-wrapper">
                     <div class="sidebar-brand">
-                        <a href="<?= site_url() ?>"><span>PT. Kharisma Sukes Persada</span></a>
+                        <a href="<?= site_url() ?>"><span>PT. Kharisma Sukses Persada</span></a>
                     </div>
                     <div class="sidebar-brand sidebar-brand-sm">
                         <a href="<?= site_url() ?>">KSP</a>

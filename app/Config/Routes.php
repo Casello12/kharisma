@@ -7,4 +7,5 @@ use CodeIgniter\Router\RouteCollection;
  */
 $routes->get('/', 'Home::index');
 $routes->get('login', 'AuthController::login');
+$routes->get('register', 'AuthController::register');
 $routes->get('dashboard', 'DashboardController::dashboard');
